@@ -1,4 +1,7 @@
 # Img-Extractor
+
+![Img-Extractor screenshot](docs/screenshot.png)
+
 Web scraper that allows a user to select whether they want to download all the images from a website or only the selected ones
 <h5>
 This code uses the <code>requests</code> library to send HTTP requests to the website and the <code>BeautifulSoup</code> library to parse the HTML response.
